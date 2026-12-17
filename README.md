@@ -34,7 +34,8 @@ https://github.com/user-attachments/assets/57d0bfe8-cfdb-4197-84a1-9cbcb162ad55"
 - **Top 5 Vendors by Spend (CAD):** Ranked horizontal bar chart of leading suppliers
 - **Avg Putaway Hours by Plant:** Plant-level putaway time comparison
 
-  ![Avg Putaway Hours by Plant](Screenshot%202026-12-17%20182621.png)
+  <img width="861" height="372" alt="Screenshot 2026-12-17 182621" src="https://github.com/user-attachments/assets/12b6a4ed-266f-4190-b322-fa5260f7ae0a" />
+  
 
 ## Sample DAX Measures
 
