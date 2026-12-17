@@ -29,7 +29,7 @@ An interactive **Power BI** executive dashboard designed to track procurement sp
 - **Monthly Spend Trend vs. OTIF %:** Combo chart comparing monthly order value (columns) against OTIF % performance (line)
 - **Spend Mix by PO Document Type:** Donut breakdown across PO document types
 
-https://github.com/user-attachments/assets/57d0bfe8-cfdb-4197-84a1-9cbcb162ad55"
+<img width="660" height="378" alt="Screenshot 2026-12-17 182613" src="https://github.com/user-attachments/assets/32962dc9-bcb2-4d7d-a2f3-60689d731559" />
 
 - **Top 5 Vendors by Spend (CAD):** Ranked horizontal bar chart of leading suppliers
 - **Avg Putaway Hours by Plant:** Plant-level putaway time comparison
