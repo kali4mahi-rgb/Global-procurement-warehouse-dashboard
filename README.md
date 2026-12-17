@@ -1,6 +1,7 @@
 # Global-procurement-warehouse-dashboard
 Global- MM and EWM for US and Canada Plants. Dashboard with detailed performance KPIs 2024- 2026
 # Global Procurement & Warehouse Performance Overview
+https://app.powerbi.com/view?r=eyJrIjoiMGM4M2M4MjctYmRjOS00ZTdjLWIwZTctOWZjODNlNjFkYmRmIiwidCI6ImVlYzRhNGZjLTVlNTQtNDFmMS05N2I5LWE3NTBjOWRjYjM3YSJ9
 
 An interactive **Power BI** executive dashboard designed to track procurement spend, supplier delivery reliability (**OTIF %**), PO document mix, top vendors, and warehouse putaway turnaround times.
 
